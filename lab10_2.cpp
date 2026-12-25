@@ -2,6 +2,22 @@
 using namespace std;
 
 //Write the function printO() here
+#include <iostream>
+using namespace std;
+
+void printO(int N,int M){
+    if (N > 0 && M > 0){
+        for(int row=1; row <= N; row++){
+            for(int col=1; col <= M; col++){
+                cout << 'O';
+            }
+            cout << '\n';
+        }
+        
+    }else {
+        cout << "Invalid input\n";
+    }
+}
 
 int main(){
 	
